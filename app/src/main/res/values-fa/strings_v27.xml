@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="trial_title">آزمایشی رایگان: وای‌فای + دیتای موبایل هم‌زمان</string>
+    <string name="trial_done_title">آزمایش رایگان تمام شد</string>
+    <string name="trial_used_of">%1$s از %2$s مصرف شده</string>
+    <string name="trial_left">%1$s باقی مانده (%2$s مصرف شده). فقط حجمی که با هر دو شبکه هم‌زمان دانلود شود شمرده می‌شود.</string>
+    <string name="trial_done_body">۵۰۰ مگابایت آزمایشی تمام شد. دانلودها حالا با یک شبکه در هر لحظه انجام می‌شوند. برای استفاده‌ی نامحدود از هر دو شبکه، نسخه‌ی پرو را بخرید.</string>
+    <string name="gate_checking">در حال اتصال به کافه‌بازار…</string>
+    <string name="gate_no_internet_title">اینترنت وصل نیست</string>
+    <string name="gate_no_internet_body">دوال‌نت در هر بار اجرا به کافه‌بازار وصل می‌شود تا دقیق بداند چقدر از ۵۰۰ مگابایت شما مصرف شده. اینترنت را روشن کنید و دوباره امتحان کنید.</string>
+    <string name="gate_no_bazaar_title">کافه‌بازار در دسترس نیست</string>
+    <string name="gate_no_bazaar_body">کافه‌بازار را نصب کنید، وارد حساب خود شوید و دوباره امتحان کنید. بدون آن برنامه باز نمی‌شود.</string>
+    <string name="gate_error_title">اتصال به کافه‌بازار ممکن نشد</string>
+    <string name="gate_error_body">اتصال به کافه‌بازار برقرار نشد. اینترنت را بررسی کنید و دوباره امتحان کنید.</string>
+    <string name="gate_retry">تلاش دوباره</string>
+</resources>
