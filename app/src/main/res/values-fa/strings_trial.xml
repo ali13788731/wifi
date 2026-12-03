@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="gate_title">ورود با کافه‌بازار</string>
+    <string name="gate_body">برای استفاده از برنامه باید به اینترنت و حساب کافه‌بازار خود وصل باشید تا مصرف دقیق حجم آزمایشی ۵۰۰ مگابایتی شما بررسی شود. حجم آزمایشی فقط یک‌بار به هر حساب بازار داده می‌شود.</string>
+    <string name="gate_offline">اینترنت قطع است. برنامه در هر بار اجرا باید به کافه‌بازار وصل شود تا دقیقاً بداند چقدر از حجم آزمایشی مصرف شده است. به اینترنت وصل شوید؛ برنامه خودکار ادامه می‌دهد.</string>
+    <string name="gate_checking">در حال اتصال به کافه‌بازار و بررسی حجم مصرف‌شده…</string>
+    <string name="gate_error">اتصال به کافه‌بازار یا خواندن حجم مصرف‌شده انجام نشد. اینترنت و برنامه‌ی کافه‌بازار را بررسی کنید و دوباره تلاش کنید.</string>
+    <string name="gate_need_bazaar">برنامه‌ی کافه‌بازار لازم است. آن را نصب کنید، وارد شوید و برگردید.</string>
+    <string name="gate_login">ورود با بازار</string>
+    <string name="gate_install">نصب کافه‌بازار</string>
+    <string name="gate_retry">تلاش دوباره</string>
+    <string name="trial_title">آزمایش رایگان: وای‌فای + دیتای موبایل هم‌زمان</string>
+    <string name="trial_used">مصرف‌شده</string>
+    <string name="trial_left">باقی‌مانده</string>
+    <string name="trial_of">%1$s از %2$s (%3$s)</string>
+    <string name="trial_note">این حجم فقط یک‌بار به هر حساب کافه‌بازار داده می‌شود، تمدید نمی‌شود و با حذف برنامه برنمی‌گردد. مصرف شما روی حساب بازار شما به‌صورت ابری ذخیره می‌شود.</string>
+    <string name="trial_done_title">حجم آزمایشی تمام شد</string>
+    <string name="trial_done_body">%1$s حجم رایگان دانلود هم‌زمان با دو شبکه، یک‌بار مصرف شد. دانلود با یک شبکه (اول وای‌فای) هنوز رایگان است. برای دانلود دوباره با هر دو شبکه، نسخه‌ی پرو را بگیرید.</string>
+    <string name="trial_single_title">دانلود با یک شبکه</string>
+    <string name="trial_single_hint">برنامه با یک شبکه هم کار می‌کند. برای استفاده از ۵۰۰ مگابایت رایگان با وای‌فای و دیتای موبایل هم‌زمان، هر دو را روشن کنید. روشن بودن دیتای موبایل اجباری نیست.</string>
+    <string name="gate_checking_purchase">در حال بررسی خرید شما در کافه‌بازار…</string>
+    <string name="pro_thanks_title">ممنون که نسخه‌ی پرو را گرفتید!</string>
+    <string name="pro_thanks_body">نسخه‌ی پرو روی حساب کافه‌بازار شما فعال شد و همه‌ی امکانات باز است. از دانلود هم‌زمان با دو شبکه، بدون محدودیت لذت ببرید.</string>
+    <string name="pro_thanks_btn">شروع</string>
+</resources>

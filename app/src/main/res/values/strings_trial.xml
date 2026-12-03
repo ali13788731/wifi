@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="gate_title">Sign in with Cafe Bazaar</string>
+    <string name="gate_body">To use the app you must be online and signed in to your Cafe Bazaar account, so your exact usage of the free 500 MB trial can be checked. The trial is given only once per Bazaar account.</string>
+    <string name="gate_offline">You are offline. Every time it starts, the app must connect to Cafe Bazaar to read exactly how much of your trial is used. Connect to the internet; it continues by itself.</string>
+    <string name="gate_checking">Connecting to Cafe Bazaar and checking your used data…</string>
+    <string name="gate_error">Could not connect to Cafe Bazaar or read your used data. Check your internet connection and the Bazaar app, then try again.</string>
+    <string name="gate_need_bazaar">The Cafe Bazaar app is required. Install it, sign in, then come back.</string>
+    <string name="gate_login">Sign in with Bazaar</string>
+    <string name="gate_install">Install Cafe Bazaar</string>
+    <string name="gate_retry">Try again</string>
+    <string name="trial_title">Free trial: Wi-Fi + mobile data together</string>
+    <string name="trial_used">Used</string>
+    <string name="trial_left">Remaining</string>
+    <string name="trial_of">%1$s of %2$s (%3$s)</string>
+    <string name="trial_note">This data is given only once per Cafe Bazaar account. It does not renew and uninstalling the app does not bring it back. Your usage is saved in the cloud on your Bazaar account.</string>
+    <string name="trial_done_title">Free trial finished</string>
+    <string name="trial_done_body">The one-time %1$s of free two-network downloading is used up. Downloads still work for free with one network (Wi-Fi first). Get Pro to download with both networks again.</string>
+    <string name="trial_single_title">Using one network</string>
+    <string name="trial_single_hint">The app works with one network. To use the free 500 MB with Wi-Fi and mobile data together, turn on both. Mobile data is not required.</string>
+    <string name="gate_checking_purchase">Checking your Cafe Bazaar purchase…</string>
+    <string name="pro_thanks_title">Thank you for going Pro!</string>
+    <string name="pro_thanks_body">Pro is now active on your Cafe Bazaar account. Every feature is unlocked, enjoy dual-network downloads without limits.</string>
+    <string name="pro_thanks_btn">Let\'s go</string>
+</resources>
